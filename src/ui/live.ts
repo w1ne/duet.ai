@@ -331,7 +331,7 @@ function skeleton(): string {
           <div class="field"><label for="own-amt">AMT pod</label><input id="own-amt" type="text" autocomplete="off" spellcheck="false" placeholder="pod id or wss://…/ws" /></div>
         </div>
       </details>
-      ${PI_EDITION ? '' : '<footer class="foot"><nav class="hint" aria-label="More projects"><a href="https://dobo.bot/">Dobo</a></nav></footer>'}
+      ${PI_EDITION ? '' : '<footer class="foot"><nav class="hint" aria-label="More projects"><a href="https://gridpass.co/">GridPass</a></nav></footer>'}
     </div>
   `;
 }
